@@ -1,0 +1,14 @@
+bikes=["enfield","himalayan","gt","classic 350"]
+console.log(bikes[2])
+
+//ex2
+
+ const cars=[]
+   cars[0]= "volvo",
+    cars[1]="suzuki",
+    cars[2]="thar"
+ 
+ console.log(cars)
+
+
+

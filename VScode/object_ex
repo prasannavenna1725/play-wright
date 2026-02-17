@@ -1,0 +1,16 @@
+const man1 = {
+    firstname : 'venna',
+    lastname :'prassu',
+    age : 20,
+}
+const man2 = {
+    firstname : 'madhu',
+    lastname :'erroju',
+    age : 21,
+    fullname : function(){
+        return this.firstname+" "+this.lastname;
+    }
+
+};
+console.log(man2.age);
+console.log(man2.fullname());
